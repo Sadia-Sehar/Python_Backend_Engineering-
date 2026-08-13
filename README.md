@@ -12,7 +12,7 @@ Python_Backend_Engineering/
 ├── Week1/
 ├── Week2/
 ├── Week3/
-└── ...
+└── Week4/
 ```
 
 ## Progress
@@ -29,8 +29,8 @@ Projects:
 - Personal Greeter & Quiz
 - Practice Exercises
 
-### 🚧 Week 2
-Current focus:
+### ✅ Week 2
+Topics covered:
 - Loops
 - Collections
 - Functions
@@ -39,6 +39,38 @@ Current focus:
 Projects:
 - Practice Exercises
 - To-Do List Manager
+
+### ✅ Week 3
+Topics covered:
+- Classes and Objects
+- The Four Pillars of OOP 
+  - Encapsulation
+  - Inheritance
+  - Polymorphism
+  - Abstraction
+- Dunder Methods
+- Properties
+- Composition
+- Method Resolution Order (MRO)
+- Name Mangling
+- Duck typing
+
+Projects:
+- Practice Exercises
+- Text Adventure Game
+
+### 🚧 Week 4
+Current Focus:
+- Modules & Packages
+- pip & Virtual Environments
+- File Handling
+- Error Handling
+- JSON
+- APIs
+- First AI Application
+
+Projects:
+Coming soon...
 
 ## 🛠️ Tech Stack
 
